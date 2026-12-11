@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Algül Otomotiv motosiklet satış ve ürün kataloğu.">
+    <title>Demo Satın Alma | Algül Otomotiv</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a class="brand" href="index.html"><span class="brand-mark">A<span>↗</span></span><span>ALGÜL
+                    <small>OTOMOTİV</small></span></a>
+            <button class="menu-toggle" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+            <nav class="nav-links"><a href="index.html">Ana Sayfa</a><a href="products.html">Motosikletler</a><a
+                    href="about.html">Hakkımızda</a><a href="contact.html">İletişim</a></nav>
+            <a class="cart-link" href="cart.html">Sepet <span id="header-cart-count">0</span></a>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <div class="eyebrow">DEMO SİPARİŞ</div>
+                <h1>Satın alma<br><em>bilgileri.</em></h1>
+                <p>Örnek formu doldurarak demo siparişini tamamlayabilirsin. Gerçek kart bilgisi girme.</p>
+            </div>
+        </section>
+        <section class="section container checkout-layout">
+            <div>
+                <div class="eyebrow">TESLİMAT BİLGİLERİ</div>
+                <h2>Sipariş detayları</h2>
+                <form id="checkout-form" class="form-card checkout-form"><label>Ad soyad<input id="buyer-name" required
+                            minlength="3" placeholder="Ad Soyad"></label><label>E-posta<input id="buyer-email"
+                            type="email" required placeholder="ornek@mail.com"></label><label>Telefon<input
+                            id="buyer-phone" type="tel" required minlength="10"
+                            placeholder="05XX XXX XX XX"></label><label>Teslimat adresi<textarea id="buyer-address"
+                            rows="3" required minlength="10" placeholder="Adres bilgisi"></textarea></label>
+                    <div class="demo-payment"><b>Demo ödeme alanı</b><small>Bu alan eğitim amaçlıdır. Gerçek banka kartı
+                            bilgisi kullanmayın.</small><label>Kart üzerindeki isim<input id="demo-card-name" required
+                                placeholder="AD SOYAD"></label><label>Örnek kart numarası<input id="demo-card-number"
+                                required maxlength="19" placeholder="0000 0000 0000 0000"></label>
+                        <div class="form-row"><label>Son kullanma<input id="demo-expiry" required maxlength="5"
+                                    placeholder="AA/YY"></label><label>CVV<input id="demo-cvv" required maxlength="4"
+                                    placeholder="123"></label></div>
+                    </div>
+                    <p id="checkout-feedback" class="feedback"></p><button class="button button-accent button-full"
+                        type="submit">Demo siparişi tamamla ✓</button>
+                </form>
+            </div>
+            <aside class="checkout-card">
+                <div class="eyebrow">SİPARİŞ ÖZETİ</div>
+                <h3>Seçtiğin motosikletler</h3>
+                <div id="checkout-summary"></div>
+                <div class="summary-total"><span>Toplam</span><b id="checkout-total">₺0</b></div>
+            </aside>
+        </section>
+        <div id="order-success" class="success-overlay hidden" role="dialog" aria-modal="true">
+            <div class="success-modal">
+                <div class="success-icon">✓</div>
+                <div class="eyebrow">DEMO SİPARİŞ TAMAMLANDI</div>
+                <h2>Siparişin başarılı!</h2>
+                <p>Demo siparişin oluşturuldu. Gerçek ödeme alınmadı ve gerçek ürün siparişi verilmedi.</p><a
+                    class="button button-dark" href="products.html">Kataloğa dön</a>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="container footer-main">
+            <div><a class="brand brand-footer" href="index.html"><span
+                        class="brand-mark">A<span>↗</span></span><span>ALGÜL <small>OTOMOTİV</small></span></a>
+                <p>Motosiklet tutkunları için doğru seçim, güvenilir yol arkadaşı.</p>
+            </div>
+            <div><b>Keşfet</b><a href="products.html">Motosikletler</a><a href="about.html">Hakkımızda</a><a
+                    href="contact.html">İletişim</a></div>
+            <div><b>İletişim</b><span>+90 555 000 00 00</span><span>info@algul.example</span><small>İletişim bilgileri
+                    proje örneğidir.</small></div>
+        </div>
+        <div class="container footer-bottom"><span>© 2026 Algül Otomotiv</span><span>Öğrenci projesi · Demo satış</span>
+        </div>
+    </footer>
+</body>
+
+</html>
