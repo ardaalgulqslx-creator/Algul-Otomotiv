@@ -6,7 +6,7 @@ Bu proje Arda Algül için hazırlanmış, motosiklet satış temalı bir web si
 1. Bu klasörü Visual Studio Code ile açın.
 2. `index.html` dosyasını Live Server ile çalıştırın.
 3. Ürünler, sepet ve demo satın alma akışını tarayıcıda test edin.
-Canlı Site : https://ardaalgulqslx-creator.github.io/Algul-Otomotiv/
+4. Canlı Site : https://ardaalgulqslx-creator.github.io/Algul-Otomotiv/
 ## Proje yapısı
 - `index.html`: Ana sayfa
 - `products.html`: Motosiklet kataloğu, arama ve kategori/fiyat filtreleri
