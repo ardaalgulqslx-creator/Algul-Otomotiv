@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Algül Otomotiv motosiklet satış ve ürün kataloğu.">
+    <title>Sepet | Algül Otomotiv</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a class="brand" href="index.html" aria-label="Algül Otomotiv ana sayfa"><img class="brand-logo" src="images/algul-logo.webp" alt="Algül Otomotiv"></a>
+            <button class="menu-toggle" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+            <nav class="nav-links"><a href="index.html">Ana Sayfa</a><a href="products.html">Motosikletler</a><a
+                    href="about.html">Hakkımızda</a><a href="contact.html">İletişim</a></nav>
+            <a class="cart-link" href="cart.html">Sepet <span id="header-cart-count">0</span></a>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <div class="eyebrow">SEPETİNİZ</div>
+                <h1>Seçimlerin<br><em>sepette.</em></h1>
+                <p>Seçtiğiniz modelleri gözden geçirin ve satın alma talebinizi hazırlayın.</p>
+            </div>
+        </section>
+        <section class="section container cart-layout">
+            <div>
+                <div class="section-heading compact">
+                    <div>
+                        <div class="eyebrow">SEPETİN</div>
+                        <h2>Sepet ürünleri</h2>
+                    </div><a class="text-link" href="products.html">Ürün ekle +</a>
+                </div>
+                <div id="cart-items" class="cart-items"></div>
+                <div id="cart-empty" class="empty-state">
+                    <h3>Sepetin şimdilik boş.</h3>
+                    <p>Beğendiğin motosikleti kataloğumuzdan ekleyebilirsin.</p><a class="button button-dark"
+                        href="products.html">Motosikletleri keşfet</a>
+                </div>
+            </div>
+            <aside class="checkout-card">
+                <div class="eyebrow">SİPARİŞ ÖZETİ</div>
+                <h3>Sepet toplamı</h3>
+                <div class="summary-row"><span>Ürün adedi</span><b id="cart-count">0</b></div>
+                <div class="summary-row"><span>Ara toplam</span><b id="cart-subtotal">₺0</b></div>
+                <div class="summary-row"><span>Vergi / teslimat</span><b>Bilgilendirme amaçlı</b></div>
+                <div class="summary-total"><span>Toplam</span><b id="cart-total">₺0</b></div><a
+                    class="button button-accent button-full" href="checkout.html">Satın alma talebine geç ↗</a>
+                <p class="note">Bu sürümde çevrimiçi ödeme ve sipariş gönderimi etkin değildir.</p>
+            </aside>
+        </section>
+    </main>
+
+<section class="location-section"><div class="container location-grid"><div class="location-copy"><div class="eyebrow">BİZİ BULUN</div><h2>Yolunuz <em>Algül'e</em> düşerse.</h2><p>Algül Otomotiv konumunu harita üzerinden görüntüleyebilirsiniz.</p><a class="location-link" href="https://www.google.com/maps/search/?api=1&query=Ba%C4%9Fdat+Caddesi%2C+Kad%C4%B1k%C3%B6y%2C+%C4%B0stanbul" target="_blank" rel="noopener">Google Haritalar'da aç ↗</a><small>Haritadaki nokta örnek konumdur; gerçek işletme adresi paylaşılmadığı için eklenmiştir.</small></div><div class="location-map"><iframe title="Bağdat Caddesi, Kadıköy haritası" src="https://maps.google.com/maps?q=Ba%C4%9Fdat%20Caddesi%2C%20Kad%C4%B1k%C3%B6y%2C%20%C4%B0stanbul&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div></div></section>
+    <footer class="footer">
+        <div class="container footer-main">
+            <div><a class="brand brand-footer" href="index.html" aria-label="Algül Otomotiv ana sayfa"><img class="brand-logo footer-logo" src="images/algul-logo.webp" alt="Algül Otomotiv"></a>
+                <p>Motosiklet tutkunları için doğru seçim, güvenilir yol arkadaşı.</p>
+            </div>
+            <div><b>Keşfet</b><a href="products.html">Motosikletler</a><a href="about.html">Hakkımızda</a><a
+                    href="contact.html">İletişim</a></div>
+            <div><b>İletişim</b><span>Ürün ve satış sorularınız için</span><a href="contact.html">İletişim formunu kullanın ↗</a></div>
+        </div>
+        <div class="container footer-bottom"><span>© 2026 Algül Otomotiv</span><span>Motosiklet tutkunları için doğru adres.</span>
+        </div>
+    </footer>
+</body>
+
+</html>
